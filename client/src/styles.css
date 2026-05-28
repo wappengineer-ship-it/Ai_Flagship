@@ -1,0 +1,395 @@
+:root {
+  color: #17201b;
+  background: #eef2ef;
+  font-family:
+    Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+button,
+a {
+  font: inherit;
+}
+
+.loading {
+  display: grid;
+  min-height: 100vh;
+  place-items: center;
+  color: #4d5b53;
+}
+
+.app-shell {
+  display: grid;
+  grid-template-columns: 250px minmax(0, 1fr);
+  min-height: 100vh;
+}
+
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  padding: 28px;
+  color: #f6fbf7;
+  background: #14251b;
+}
+
+.brand-mark,
+.sidebar a,
+.topbar button,
+.metric-icon,
+.recommendation {
+  display: flex;
+  align-items: center;
+}
+
+.brand-mark {
+  gap: 10px;
+  font-size: 1.05rem;
+  font-weight: 800;
+}
+
+.sidebar nav {
+  display: grid;
+  gap: 8px;
+}
+
+.sidebar a {
+  gap: 10px;
+  min-height: 44px;
+  padding: 0 12px;
+  color: #c7d7ce;
+  text-decoration: none;
+  border-radius: 8px;
+}
+
+.sidebar a.active,
+.sidebar a:hover {
+  color: #ffffff;
+  background: #254636;
+}
+
+.workspace {
+  display: grid;
+  gap: 24px;
+  align-content: start;
+  padding: 32px;
+}
+
+.topbar {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  color: #587265;
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+h1,
+h2,
+p {
+  margin-top: 0;
+}
+
+h1 {
+  max-width: 850px;
+  margin-bottom: 0;
+  color: #132118;
+  font-size: clamp(2rem, 4vw, 4.4rem);
+  line-height: 0.96;
+  letter-spacing: 0;
+}
+
+h2 {
+  margin-bottom: 0;
+  font-size: 1.1rem;
+}
+
+.topbar button {
+  gap: 9px;
+  min-height: 44px;
+  padding: 0 16px;
+  color: #ffffff;
+  white-space: nowrap;
+  cursor: pointer;
+  background: #17684a;
+  border: 0;
+  border-radius: 8px;
+  box-shadow: 0 12px 24px rgba(23, 104, 74, 0.18);
+}
+
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.metric-card,
+.panel {
+  background: #ffffff;
+  border: 1px solid #dbe5de;
+  border-radius: 8px;
+  box-shadow: 0 18px 48px rgba(31, 45, 36, 0.06);
+}
+
+.metric-card {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr);
+  gap: 14px;
+  padding: 18px;
+}
+
+.metric-icon {
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  color: #17684a;
+  background: #e8f6ef;
+  border-radius: 8px;
+}
+
+.metric-card p {
+  margin-bottom: 6px;
+  color: #5f7168;
+  font-size: 0.82rem;
+}
+
+.metric-card strong {
+  display: block;
+  color: #14251b;
+  font-size: 1.6rem;
+  line-height: 1.1;
+}
+
+.metric-card span {
+  display: block;
+  margin-top: 8px;
+  color: #728078;
+  font-size: 0.82rem;
+}
+
+.content-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(320px, 0.7fr);
+  gap: 18px;
+}
+
+.panel {
+  padding: 20px;
+}
+
+.panel-heading {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+
+.panel-action {
+  color: #5f7168;
+  font-size: 0.84rem;
+}
+
+.client-panel,
+.workflow-panel {
+  grid-column: 1;
+}
+
+.ai-panel {
+  grid-row: span 2;
+}
+
+.client-list,
+.recommendation-list,
+.workflow-grid {
+  display: grid;
+  gap: 10px;
+}
+
+.client-row {
+  display: grid;
+  grid-template-columns: minmax(180px, 1fr) minmax(120px, 180px) auto auto;
+  gap: 16px;
+  align-items: center;
+  padding: 14px;
+  background: #f8faf8;
+  border: 1px solid #edf1ee;
+  border-radius: 8px;
+}
+
+.client-row strong,
+.workflow-card strong,
+.recommendation strong {
+  color: #18251d;
+}
+
+.client-row span,
+.workflow-card span,
+.recommendation span {
+  color: #687970;
+  font-size: 0.86rem;
+}
+
+.client-row > div:first-child {
+  display: grid;
+  gap: 4px;
+}
+
+.health-meter {
+  height: 9px;
+  overflow: hidden;
+  background: #dce8e1;
+  border-radius: 999px;
+}
+
+.health-meter span {
+  display: block;
+  height: 100%;
+  background: #20a66f;
+}
+
+.pill {
+  justify-self: end;
+  min-width: 74px;
+  padding: 6px 10px;
+  color: #31513d;
+  text-align: center;
+  background: #e8f6ef;
+  border-radius: 999px;
+}
+
+.pill.medium,
+.pill.watch {
+  color: #735812;
+  background: #fff3cf;
+}
+
+.pill.high,
+.pill.blocked {
+  color: #8f2d2d;
+  background: #ffe1df;
+}
+
+.recommendation {
+  gap: 12px;
+  padding: 14px 0;
+  border-bottom: 1px solid #e7eee9;
+}
+
+.recommendation:last-child {
+  border-bottom: 0;
+}
+
+.recommendation svg {
+  flex: 0 0 auto;
+  color: #17684a;
+}
+
+.recommendation div {
+  display: grid;
+  flex: 1;
+  gap: 4px;
+}
+
+.workflow-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.workflow-card {
+  display: grid;
+  gap: 18px;
+  min-height: 150px;
+  padding: 16px;
+  background: #f8faf8;
+  border: 1px solid #edf1ee;
+  border-radius: 8px;
+}
+
+.workflow-card .pill {
+  justify-self: start;
+}
+
+.workflow-card div {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+@media (max-width: 1050px) {
+  .app-shell {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    position: sticky;
+    top: 0;
+    z-index: 2;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 20px;
+  }
+
+  .sidebar nav {
+    display: flex;
+    overflow-x: auto;
+  }
+
+  .metrics-grid,
+  .content-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .client-panel,
+  .workflow-panel,
+  .ai-panel {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 760px) {
+  .workspace {
+    padding: 22px 16px;
+  }
+
+  .topbar {
+    display: grid;
+  }
+
+  .topbar button {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .metrics-grid,
+  .content-grid,
+  .workflow-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .client-row {
+    grid-template-columns: 1fr;
+  }
+
+  .pill {
+    justify-self: start;
+  }
+}

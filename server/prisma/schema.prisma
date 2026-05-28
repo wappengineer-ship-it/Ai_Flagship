@@ -1,0 +1,50 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum RiskLevel {
+  LOW
+  MEDIUM
+  HIGH
+}
+
+enum WorkflowStatus {
+  HEALTHY
+  WATCH
+  BLOCKED
+}
+
+model Client {
+  id             String   @id @default(cuid())
+  name           String
+  industry       String
+  owner          String
+  healthScore    Int
+  monthlyRevenue Int
+  risk           RiskLevel
+  createdAt      DateTime @default(now())
+  updatedAt      DateTime @updatedAt
+}
+
+model Workflow {
+  id              String         @id @default(cuid())
+  name            String
+  status          WorkflowStatus
+  cycleTimeHours  Int
+  automationRate  Int
+  createdAt       DateTime       @default(now())
+  updatedAt       DateTime       @updatedAt
+}
+
+model Recommendation {
+  id         String   @id @default(cuid())
+  title      String
+  impact     String
+  confidence Int
+  createdAt  DateTime @default(now())
+}
