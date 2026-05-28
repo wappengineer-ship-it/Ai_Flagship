@@ -1,1 +1,1 @@
-{"root":["./src/app.tsx","./src/main.tsx","./src/components/metriccard.tsx","./src/lib/api.ts"],"version":"5.9.3"}
+{"root":["./src/app.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/components/airecommendationspanel.tsx","./src/components/clienthealthpanel.tsx","./src/components/dashboardheader.tsx","./src/components/metriccard.tsx","./src/components/metricsgrid.tsx","./src/components/sidebar.tsx","./src/components/workflowintelligencepanel.tsx","./src/lib/api.ts","./src/lib/formatters.ts"],"version":"5.9.3"}
